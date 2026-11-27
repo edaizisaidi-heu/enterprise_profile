@@ -1,0 +1,107 @@
+{
+  "system": "OMEGA-SOVEREIGN-INTELLIGENCE",
+  "generated_at_utc": "2026-11-27T02:33:54.650742+00:00",
+  "active_model": "gemini-3.1-flash-lite",
+  "shards_count": 20,
+  "html_pages_upgraded": [
+    "404.html",
+    "_not-found.html",
+    "docs.html",
+    "index.html",
+    "portal.html",
+    "privacy.html",
+    "research.html",
+    "security.html",
+    "terms.html"
+  ],
+  "sitemap_endpoints": [
+    {
+      "path": "index.html",
+      "exists_in_repo": true,
+      "bytes": 26434
+    },
+    {
+      "path": "portal.html",
+      "exists_in_repo": true,
+      "bytes": 23763
+    },
+    {
+      "path": "research.html",
+      "exists_in_repo": true,
+      "bytes": 9360
+    },
+    {
+      "path": "docs.html",
+      "exists_in_repo": true,
+      "bytes": 12922
+    },
+    {
+      "path": "security.html",
+      "exists_in_repo": true,
+      "bytes": 7650
+    },
+    {
+      "path": "privacy.html",
+      "exists_in_repo": true,
+      "bytes": 10437
+    },
+    {
+      "path": "terms.html",
+      "exists_in_repo": true,
+      "bytes": 10259
+    },
+    {
+      "path": "404.html",
+      "exists_in_repo": true,
+      "bytes": 11684
+    },
+    {
+      "path": "_not-found.html",
+      "exists_in_repo": true,
+      "bytes": 11684
+    },
+    {
+      "path": "openapi.json",
+      "exists_in_repo": true,
+      "bytes": 13716
+    },
+    {
+      "path": "security.txt",
+      "exists_in_repo": true,
+      "bytes": 360
+    },
+    {
+      "path": "security.json",
+      "exists_in_repo": true,
+      "bytes": 460
+    },
+    {
+      "path": "ca.crt",
+      "exists_in_repo": true,
+      "bytes": 2155
+    },
+    {
+      "path": "attestation/security.json",
+      "exists_in_repo": true,
+      "bytes": 460
+    },
+    {
+      "path": "attestation/sovereign_consensus.json",
+      "exists_in_repo": true,
+      "bytes": 1664
+    },
+    {
+      "path": ".well-known/security.txt",
+      "exists_in_repo": true,
+      "bytes": 360
+    }
+  ],
+  "telemetry_links": {
+    "graph_3000": "http://127.0.0.1:3000/omega_20key_graph.html",
+    "graph_3001": "http://127.0.0.1:3001/omega_20key_graph.html",
+    "graph_3002": "http://127.0.0.1:3002/omega_20key_graph.html",
+    "bridge_8010_health": "http://127.0.0.1:8010/health",
+    "bridge_8010_context": "http://127.0.0.1:8010/v1/knowledge/context?query=OMEGA",
+    "plasma_8000_health": "http://127.0.0.1:8000/api/health"
+  }
+}
