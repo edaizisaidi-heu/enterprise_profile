@@ -18,6 +18,63 @@
     .btn:hover { text-decoration: none; opacity: 0.9; }
     footer { margin-top: 30px; padding-top: 20px; border-top: 1px solid #1e293b; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 0.85rem; color: #64748b; }
   </style>
+<!-- OMEGA_PORTAL_BUTTON_STYLES_START -->
+<style>
+  #sovereign-pillars, #sitemap-buttons {
+    margin: 24px auto;
+    padding: 20px;
+    max-width: 1100px;
+    background: #0b1120;
+    color: #e2e8f0;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 12px;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #sovereign-pillars h2, #sitemap-buttons h2 {
+    margin: 0 0 14px 0;
+    font-size: 1.15rem;
+    color: #38bdf8;
+  }
+  .pillar-btn-grid, .sitemap-btn-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .btn.pillar-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #1d4ed8;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+  }
+  .btn.pillar-btn:hover { background: #2563eb; }
+  .btn.sitemap-btn {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 6px;
+    background: #1e293b;
+    color: #7dd3fc;
+    border: 1px solid rgba(125, 211, 252, 0.35);
+    text-decoration: none;
+    font-family: monospace;
+    font-size: 0.8rem;
+  }
+  .btn.sitemap-btn:hover { background: #334155; color: #ffffff; }
+  .pillar-detail {
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 8px;
+    background: #030712;
+    border: 1px solid rgba(168, 85, 247, 0.35);
+  }
+  .pillar-detail h3 { margin: 0 0 6px 0; color: #c084fc; font-size: 1rem; }
+  .pillar-detail p { margin: 0; color: #cbd5e1; font-size: 0.9rem; line-height: 1.5; }
+</style>
+<!-- OMEGA_PORTAL_BUTTON_STYLES_END -->
 </head>
 <body>
   <div class="container">
@@ -123,5 +180,47 @@ python3 tessera_cli.py verify-remote --target-url https://tesseraqs.cloud-ip.cc<
       </div>
     </footer>
   </div>
+
+
+<!-- CORE_PILLAR_BUTTONS_START -->
+<section id="sovereign-pillars" aria-label="Sovereign Pillars">
+  <h2>Sovereign Pillars</h2>
+  <div class="pillar-btn-grid">
+    <a class="btn pillar-btn" href="#quantum-cloud">QUANTUM CLOUD</a>
+    <a class="btn pillar-btn" href="research.html">RESEARCH</a>
+    <a class="btn pillar-btn" href="#solutions">SOLUTIONS</a>
+    <a class="btn pillar-btn" href="docs.html">DEVELOPER PORTAL</a>
+  </div>
+  <div id="quantum-cloud" class="pillar-detail">
+    <h3>QUANTUM CLOUD</h3>
+    <p>Sovereign local-first &amp; hybrid compute orchestration across PLASMA-ASGI-CORE (:8000), Antigravity Bridge (:8010), and The Great Scribe Knowledge Engine (:8081).</p>
+  </div>
+  <div id="solutions" class="pillar-detail">
+    <h3>SOLUTIONS</h3>
+    <p>Deterministic C2 telemetry listener, cryptographic attestation artifacts, and automated self-healing daemon/watchdog operations.</p>
+  </div>
+</section>
+<!-- CORE_PILLAR_BUTTONS_END -->
+<!-- SITEMAP_LINK_BUTTONS_START -->
+<section id="sitemap-buttons" aria-label="Sitemap Navigation">
+  <h2>Sitemap Endpoints (14)</h2>
+  <div class="sitemap-btn-grid">
+    <a class="btn sitemap-btn" href="./">/</a>
+    <a class="btn sitemap-btn" href="portal.html">/portal.html</a>
+    <a class="btn sitemap-btn" href="research.html">/research.html</a>
+    <a class="btn sitemap-btn" href="security.html">/security.html</a>
+    <a class="btn sitemap-btn" href="ca.crt">/ca.crt</a>
+    <a class="btn sitemap-btn" href="security.json">/security.json</a>
+    <a class="btn sitemap-btn" href="security.txt">/security.txt</a>
+    <a class="btn sitemap-btn" href="attestation/security.json">/attestation/security.json</a>
+    <a class="btn sitemap-btn" href="privacy.html">/privacy.html</a>
+    <a class="btn sitemap-btn" href="terms.html">/terms.html</a>
+    <a class="btn sitemap-btn" href="attestation/sovereign_consensus.json">/attestation/sovereign_consensus.json</a>
+    <a class="btn sitemap-btn" href=".well-known/security.txt">/.well-known/security.txt</a>
+    <a class="btn sitemap-btn" href="docs.html">/docs.html</a>
+    <a class="btn sitemap-btn" href="openapi.json">/openapi.json</a>
+  </div>
+</section>
+<!-- SITEMAP_LINK_BUTTONS_END -->
 </body>
 </html>
