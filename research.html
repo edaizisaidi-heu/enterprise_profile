@@ -14,8 +14,120 @@
     .callout { background: #030712; border-left: 4px solid #38bdf8; padding: 16px; border-radius: 4px; margin: 20px 0; font-family: monospace; font-size: 0.9rem; color: #a5f3fc; }
     footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #1e293b; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 0.85rem; color: #64748b; }
   </style>
+<!-- OMEGA_GUI_POLISH_START -->
+<style id="omega-gui-polish">
+  :root {
+    --omega-bg: #070d19;
+    --omega-surface: rgba(15, 23, 42, 0.86);
+    --omega-surface-2: rgba(30, 41, 59, 0.72);
+    --omega-border: rgba(148, 163, 184, 0.22);
+    --omega-accent: #38bdf8;
+    --omega-accent-2: #818cf8;
+    --omega-text: #e2e8f0;
+    --omega-muted: #94a3b8;
+  }
+  html { scroll-behavior: smooth; }
+  body.omega-gui-ready {
+    background: radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.12), transparent 40%),
+                radial-gradient(circle at 85% 20%, rgba(129, 140, 248, 0.12), transparent 42%),
+                var(--omega-bg, #070d19);
+    color: var(--omega-text, #e2e8f0);
+    line-height: 1.65;
+  }
+  .omega-gui-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 16px;
+    margin: 0 auto 18px auto;
+    max-width: 1180px;
+    background: rgba(7, 13, 25, 0.88);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--omega-border);
+    border-radius: 12px;
+  }
+  .omega-gui-brand {
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+    color: var(--omega-accent);
+    text-decoration: none;
+  }
+  .omega-gui-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .omega-gui-links a {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--omega-text);
+    background: var(--omega-surface-2);
+    border: 1px solid var(--omega-border);
+    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+  .omega-gui-links a:hover {
+    transform: translateY(-1px);
+    border-color: var(--omega-accent);
+    background: rgba(56, 189, 248, 0.16);
+  }
+  .sitemap-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .pillar-detail {
+    background: var(--omega-surface);
+    border: 1px solid var(--omega-border);
+    border-radius: 12px;
+    padding: 14px;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .pillar-detail:hover {
+    transform: translateY(-2px);
+    border-color: var(--omega-accent);
+  }
+  .omega-gui-footer {
+    max-width: 1180px;
+    margin: 28px auto 18px auto;
+    padding: 12px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--omega-border);
+    background: var(--omega-surface);
+    color: var(--omega-muted);
+    font-size: 0.82rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+</style>
+<!-- OMEGA_GUI_POLISH_END -->
 </head>
-<body>
+<body class="omega-gui-ready">
+<!-- OMEGA_GUI_NAV_START -->
+<nav class="omega-gui-nav" aria-label="Sovereign Sitemap Navigation">
+  <a class="omega-gui-brand" href="./">OMEGA · TESSERAQS</a>
+  <div class="omega-gui-links">
+    <a href="./">Utama</a>
+    <a href="portal.html">Portal</a>
+    <a href="research.html">Research</a>
+    <a href="docs.html">Docs</a>
+    <a href="security.html">Security</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="openapi.json">OpenAPI</a>
+  </div>
+</nav>
+<!-- OMEGA_GUI_NAV_END -->
   <div class="container">
     <div style="margin-bottom: 20px;">
       <a href="index.html">&larr; Kembali ke Laman Utama</a>
@@ -55,5 +167,11 @@
       </div>
     </footer>
   </div>
+<!-- OMEGA_GUI_FOOTER_START -->
+<footer class="omega-gui-footer">
+  <span>Sovereign Enterprise Profile · GUI Sitemap Unified</span>
+  <span><a href="portal.html#sitemap-recursive-details" style="color:#38bdf8;text-decoration:none">14 Sitemap Endpoints</a> · <a href="security.txt" style="color:#38bdf8;text-decoration:none">security.txt</a></span>
+</footer>
+<!-- OMEGA_GUI_FOOTER_END -->
 </body>
 </html>
