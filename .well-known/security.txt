@@ -1,7 +1,5 @@
-Contact: mailto:security@tesseraqs.cloud-ip.cc
-Expires: 2027-10-07T00:00:00.000Z
-Preferred-Languages: en, ms
+Contact: mailto:edaizisaidi@gmail.com
 Canonical: https://tesseraqs.cloud-ip.cc/.well-known/security.txt
 Policy: https://tesseraqs.cloud-ip.cc/security.html
-Acknowledgments: https://tesseraqs.cloud-ip.cc/attestation/sovereign_consensus.json
-Encryption: https://tesseraqs.cloud-ip.cc/ca.crt
+Preferred-Languages: ms, en
+Expires: 2027-12-26T00:00:00.000Z

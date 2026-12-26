@@ -3,185 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TesseraQS - RFC 9116 Security Policy</title>
+  <title>Polisi Pendedahan Keselamatan (RFC 9116) — Aizisaidi Abdul Aziz</title>
   <style>
-    body { background: #0b0f19; color: #00ffcc; font-family: monospace; padding: 40px 20px; }
-    .card { border: 1px solid #00ffcc; padding: 25px; border-radius: 8px; max-width: 800px; margin: auto; background: rgba(15, 23, 42, 0.9); }
-    h1 { color: #fff; border-bottom: 1px dashed #00ffcc; padding-bottom: 10px; }
-    a { color: #39ff14; }
+    body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #f8fafc; color: #0f2942; line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 40px auto; padding: 0 20px; }
+    .card { background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #0f2942; border-radius: 10px; padding: 32px; box-shadow: 0 4px 16px rgba(15,41,66,0.06); }
+    h1 { margin: 0 0 8px; font-size: 1.65rem; }
+    h2 { margin: 24px 0 8px; font-size: 1.15rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    p, li { color: #334155; font-size: 0.95rem; }
+    .badge { display: inline-block; background: #e0f2fe; color: #0c4a6e; border: 1px solid #bae6fd; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; margin-bottom: 14px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 0.85rem; }
+    a { color: #0f766e; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.85rem; color: #64748b; }
   </style>
-<!-- OMEGA_GUI_POLISH_START -->
-<style id="omega-gui-polish">
-  :root {
-    --omega-bg: #070d19;
-    --omega-surface: rgba(15, 23, 42, 0.86);
-    --omega-surface-2: rgba(30, 41, 59, 0.72);
-    --omega-border: rgba(148, 163, 184, 0.22);
-    --omega-accent: #38bdf8;
-    --omega-accent-2: #818cf8;
-    --omega-text: #e2e8f0;
-    --omega-muted: #94a3b8;
-  }
-  html { scroll-behavior: smooth; }
-  body.omega-gui-ready {
-    background: radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.12), transparent 40%),
-                radial-gradient(circle at 85% 20%, rgba(129, 140, 248, 0.12), transparent 42%),
-                var(--omega-bg, #070d19);
-    color: var(--omega-text, #e2e8f0);
-    line-height: 1.65;
-  }
-  .omega-gui-nav {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 10px 16px;
-    margin: 0 auto 18px auto;
-    max-width: 1180px;
-    background: rgba(7, 13, 25, 0.88);
-    backdrop-filter: blur(12px);
-    border: 1px solid var(--omega-border);
-    border-radius: 12px;
-  }
-  .omega-gui-brand {
-    font-weight: 700;
-    font-size: 0.9rem;
-    letter-spacing: 0.04em;
-    color: var(--omega-accent);
-    text-decoration: none;
-  }
-  .omega-gui-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .omega-gui-links a {
-    font-size: 0.8rem;
-    padding: 5px 10px;
-    border-radius: 8px;
-    text-decoration: none;
-    color: var(--omega-text);
-    background: var(--omega-surface-2);
-    border: 1px solid var(--omega-border);
-    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
-  }
-  .omega-gui-links a:hover {
-    transform: translateY(-1px);
-    border-color: var(--omega-accent);
-    background: rgba(56, 189, 248, 0.16);
-  }
-  .sitemap-detail-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 12px;
-    margin-top: 12px;
-  }
-  .pillar-detail {
-    background: var(--omega-surface);
-    border: 1px solid var(--omega-border);
-    border-radius: 12px;
-    padding: 14px;
-    transition: transform 0.15s ease, border-color 0.15s ease;
-  }
-  .pillar-detail:hover {
-    transform: translateY(-2px);
-    border-color: var(--omega-accent);
-  }
-  .omega-gui-footer {
-    max-width: 1180px;
-    margin: 28px auto 18px auto;
-    padding: 12px 16px;
-    border-radius: 12px;
-    border: 1px solid var(--omega-border);
-    background: var(--omega-surface);
-    color: var(--omega-muted);
-    font-size: 0.82rem;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 8px;
-  }
-</style>
-<!-- OMEGA_GUI_POLISH_END -->
 </head>
-<body class="omega-gui-ready">
-<!-- OMEGA_GUI_NAV_START -->
-<nav class="omega-gui-nav" aria-label="Sovereign Sitemap Navigation">
-  <a class="omega-gui-brand" href="./">OMEGA · TESSERAQS</a>
-  <div class="omega-gui-links">
-    <a href="./">Utama</a>
-    <a href="portal.html">Portal</a>
-    <a href="research.html">Research</a>
-    <a href="docs.html">Docs</a>
-    <a href="security.html">Security</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-    <a href="openapi.json">OpenAPI</a>
-  </div>
-</nav>
-<!-- OMEGA_GUI_NAV_END -->
-  <div class="card">
-    <h1>[RFC 9116] SOVEREIGN SECURITY ATTESTATION</h1>
-    <p><strong>Contact:</strong> <a href="mailto:security@tesseraqs.cloud-ip.cc">security@tesseraqs.cloud-ip.cc</a></p>
-    <p><strong>Status:</strong> 100% Sovereign Defense Active</p>
-    <p><strong>Canonical Policy:</strong> <a href=".well-known/security.txt">security.txt</a> | <a href="security.json">security.json</a></p>
-    <p><strong>Consensus Proof:</strong> <a href="attestation/sovereign_consensus.json">sovereign_consensus.json</a></p>
-    <p><strong>ZKP Circuit:</strong> corporate_auth (Groth16 / PLONK)</p>
-    <p><strong>Encryption:</strong> TLS 1.3 Strict / RSA-4096 Root CA (<a href="ca.crt">ca.crt</a>)</p>
-    <p><strong>API Specification:</strong> <a href="openapi.json">OpenAPI 3.1 Spec</a> | <a href="docs.html">Dokumentasi Interaktif</a></p>
-    <div style="margin-top:20px; border-top:1px dashed #00ffcc; padding-top:10px;">
-      <a href="index.html">&larr; Kembali ke Laman Utama</a> |
-      <a href="portal.html">Portal Pembangun</a> |
-      <a href="docs.html">Dokumentasi API</a> |
-      <a href="research.html">Penyelidikan</a> |
-      <a href="privacy.html">Dasar Privasi</a> |
-      <a href="terms.html">Terma Perkhidmatan</a>
-    </div>
-  </div>
-<!-- OMEGA_SITEMAP_20KEY_UPGRADE_START -->
-<section class="pillar-detail" id="omega-sitemap-20key-matrix" style="margin-top:16px;">
-  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
-    <strong>OMEGA 20-Key Sitemap &amp; Inference Telemetry</strong>
-    <span style="font-size:0.78rem;color:#38bdf8;">Model: gemini-3.1-flash-lite · 20 Shards</span>
-  </div>
-  <div class="sitemap-detail-grid">
-    <div class="pillar-detail">
-      <strong>Grafik Kuota 20-Key</strong>
-      <p style="margin:6px 0 0;font-size:0.82rem;color:#94a3b8;">Visualisasi status shard, latensi &amp; ketersediaan model.</p>
-      <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:8px;font-size:0.8rem;">
-        <a href="http://127.0.0.1:3000/omega_20key_graph.html" style="color:#38bdf8;">:3000</a>
-        <a href="http://127.0.0.1:3001/omega_20key_graph.html" style="color:#38bdf8;">:3001</a>
-        <a href="http://127.0.0.1:3002/omega_20key_graph.html" style="color:#38bdf8;">:3002</a>
-      </div>
-    </div>
-    <div class="pillar-detail">
-      <strong>Bridge &amp; ASGI Endpoints</strong>
-      <p style="margin:6px 0 0;font-size:0.82rem;color:#94a3b8;">Semakan kesihatan perkhidmatan runsv &amp; konteks pengetahuan.</p>
-      <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:8px;font-size:0.8rem;">
-        <a href="http://127.0.0.1:8010/health" style="color:#38bdf8;">:8010/health</a>
-        <a href="http://127.0.0.1:8010/v1/knowledge/context?query=OMEGA" style="color:#38bdf8;">:8010/context</a>
-        <a href="http://127.0.0.1:8000/api/health" style="color:#38bdf8;">:8000/api/health</a>
-      </div>
-    </div>
-    <div class="pillar-detail">
-      <strong>14 Laluan Sitemap Teras</strong>
-      <p style="margin:6px 0 0;font-size:0.82rem;color:#94a3b8;">index, portal, research, docs, security, privacy, terms, openapi.json, security.txt, ca.crt &amp; attestation.</p>
-      <div style="margin-top:8px;font-size:0.8rem;">
-        <a href="portal.html#sitemap-recursive-details" style="color:#38bdf8;">Buka Indeks Sitemap</a>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge">RFC 9116 • L1–L2 Independent R&amp;D</div>
+      <h1>Polisi Pendedahan Keselamatan / Security Disclosure Policy</h1>
+      <p>Halaman ini menetapkan saluran pelaporan kerentanan keselamatan secara bertanggungjawab bagi laman statik <strong>tesseraqs.cloud-ip.cc</strong> dan repositori awam berkaitan di bawah inisiatif R&amp;D bebas <strong>Aizisaidi Abdul Aziz</strong> (Teluk Intan, Perak, Malaysia).</p>
+
+      <h2>1. Pengisytiharan Entiti &amp; Status Sebenar</h2>
+      <p>Nama kerja <code>omega-sovereign-intelligence</code>, <code>tesseraQs</code>, dan <code>QuantumAI Dynamics</code> merujuk kepada <strong>satu (1) inisiatif R&amp;D bebas yang sama</strong> (belum berdaftar SSM/ROS; tiada lesen BNM/SC; tahap kematangan <strong>L1–L2</strong>, ujian dalaman L3 terhad pada modul NCDC-MY sahaja; bukan L4/audit bebas dan bukan L5/produksi). Laman ini ialah laman maklumat statik semata-mata dan tidak menyimpan data peribadi pengguna atau memproses transaksi kewangan.</p>
+
+      <h2>2. Saluran Pelaporan Rasmi</h2>
+      <ul>
+        <li><strong>E-mel Utama Disahkan:</strong> <a href="mailto:edaizisaidi@gmail.com">edaizisaidi@gmail.com</a></li>
+        <li><strong>Telefon:</strong> +601167608540</li>
+        <li><strong>Lokasi:</strong> Teluk Intan, Perak, Malaysia</li>
+        <li><strong>GitHub Awam:</strong> <a href="https://github.com/tesseraQs">github.com/tesseraQs</a> · <a href="https://github.com/edaizisaidi-heu">github.com/edaizisaidi-heu</a></li>
+      </ul>
+
+      <h2>3. Rekod <code>/.well-known/security.txt</code></h2>
+      <pre>Contact: mailto:edaizisaidi@gmail.com
+Canonical: https://tesseraqs.cloud-ip.cc/.well-known/security.txt
+Policy: https://tesseraqs.cloud-ip.cc/security.html
+Preferred-Languages: ms, en
+Expires: 2027-12-26T00:00:00.000Z</pre>
+
+      <h2>4. Garis Panduan Pendedahan Bertanggungjawab</h2>
+      <ul>
+        <li>Jangan jalankan ujian beban/DoS, eksploitasi data pihak ketiga, atau pengubahan tanpa kebenaran.</li>
+        <li>Sertakan langkah pembiakan ringkas dan pautan/fail berkaitan agar semakan dapat dibuat dengan tepat.</li>
+        <li><em>Tiada program ganjaran tunai (bug bounty) berbayar ditawarkan pada peringkat R&amp;D bebas ini.</em></li>
+      </ul>
+
+      <div class="footer">
+        <a href="index.html">&larr; Kembali ke Profil Utama</a> · <a href="privacy.html">Privasi</a> · <a href="terms.html">Terma</a>
       </div>
     </div>
   </div>
-</section>
-<!-- OMEGA_SITEMAP_20KEY_UPGRADE_END -->
-<!-- OMEGA_GUI_FOOTER_START -->
-<footer class="omega-gui-footer">
-  <span>Sovereign Enterprise Profile · GUI Sitemap Unified</span>
-  <span><a href="portal.html#sitemap-recursive-details" style="color:#38bdf8;text-decoration:none">14 Sitemap Endpoints</a> · <a href="security.txt" style="color:#38bdf8;text-decoration:none">security.txt</a></span>
-</footer>
-<!-- OMEGA_GUI_FOOTER_END -->
 </body>
 </html>
